@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "workbench.startupEditor": "none",
+  "editor.minimap.enabled": false,
+  "editor.fontSize": 15,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
